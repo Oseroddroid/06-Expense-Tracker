@@ -1,0 +1,74 @@
+[
+  {
+    "_id": "46eb34fe4e30f3aa18fdc8c3",
+    "description": "Courses alimentaires",
+    "montant": 48.3,
+    "categorie": "Alimentation",
+    "date": "2026-11-01",
+    "createdAt": "2026-11-27T21:39:29.484Z",
+    "updatedAt": "2026-11-27T21:39:29.484Z"
+  },
+  {
+    "_id": "5b4b91819679126b1904dcb5",
+    "description": "Abonnement métro",
+    "montant": 38.5,
+    "categorie": "Transport",
+    "date": "2026-11-04",
+    "createdAt": "2026-11-27T21:39:28.484Z",
+    "updatedAt": "2026-11-27T21:39:28.484Z"
+  },
+  {
+    "_id": "5cb8a2f286feac5bfca05366",
+    "description": "Loyer du mois",
+    "montant": 890,
+    "categorie": "Logement",
+    "date": "2026-11-07",
+    "createdAt": "2026-11-27T21:39:27.484Z",
+    "updatedAt": "2026-11-27T21:39:27.484Z"
+  },
+  {
+    "_id": "c4ed2dfca321ebef9849b5d6",
+    "description": "Cinéma",
+    "montant": 14,
+    "categorie": "Loisirs",
+    "date": "2026-11-10",
+    "createdAt": "2026-11-27T21:39:26.484Z",
+    "updatedAt": "2026-11-27T21:39:26.484Z"
+  },
+  {
+    "_id": "35cb2fd4af0e028013a041ef",
+    "description": "Pharmacie",
+    "montant": 22.75,
+    "categorie": "Santé",
+    "date": "2026-11-13",
+    "createdAt": "2026-11-27T21:39:25.484Z",
+    "updatedAt": "2026-11-27T21:39:25.484Z"
+  },
+  {
+    "_id": "085cc9b9d9ad95c921f2dbc1",
+    "description": "Café et pain",
+    "montant": 6.8,
+    "categorie": "Alimentation",
+    "date": "2026-11-16",
+    "createdAt": "2026-11-27T21:39:24.484Z",
+    "updatedAt": "2026-11-27T21:39:24.484Z"
+  },
+  {
+    "_id": "322dbcd1c951b2aa2b531b1a",
+    "description": "Essence",
+    "montant": 55.2,
+    "categorie": "Transport",
+    "date": "2026-11-19",
+    "createdAt": "2026-11-27T21:39:23.484Z",
+    "updatedAt": "2026-11-27T21:39:23.484Z"
+  },
+  {
+    "_id": "4c363276c731b42cbae5f207",
+    "description": "Petit matériel de bureau",
+    "montant": 19.99,
+    "categorie": "Autre",
+    "date": "2026-11-22",
+    "createdAt": "2026-11-27T21:39:22.484Z",
+    "updatedAt": "2026-11-27T21:39:22.484Z"
+  }
+]
